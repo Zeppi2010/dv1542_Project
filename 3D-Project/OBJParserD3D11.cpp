@@ -231,7 +231,7 @@ MeshD3D11* OBJParserD3D11::LoadMesh(ID3D11Device* device, const std::string& obj
 
 	MeshData meshData;
 	meshData.vertexInfo.sizeOfVertex = sizeof(Vertex);
-	meshData.vertexInfo.nrOfVerticesInBuffer = data.vertexData.size() / 8;
+	meshData.vertexInfo.nrOfVerticesInBuffer = data.vertexData.size();
 	meshData.vertexInfo.vertexData = data.vertexData.data();
 	meshData.indexInfo.nrOfIndicesInBuffer = data.indexData.size();
 	meshData.indexInfo.indexData = data.indexData.data();
