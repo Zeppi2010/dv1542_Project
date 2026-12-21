@@ -35,3 +35,6 @@ Desktop.ini
 *.tlog
 *.tmp
 
+# ----- Kompilerade Shaders -----
+*.cso
+
