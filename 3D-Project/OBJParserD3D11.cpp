@@ -374,4 +374,9 @@ OBJParserD3D11::~OBJParserD3D11()
 	delete defaultTexture;
 }
 
+void OBJParserD3D11::SetBaseDirectory(const std::string& directory)
+{
+	baseDirectory = directory;
+}
+
 

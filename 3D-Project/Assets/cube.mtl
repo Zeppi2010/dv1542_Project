@@ -1,0 +1,11 @@
+# Materials for cube.obj
+newmtl checker
+Ns 64.000000
+map_Ka checker.png
+map_Kd checker.png
+map_Ks checker_specular.png
+
+newmtl stripes
+Ns 8.000000
+map_Ka stripes.png
+map_Kd stripes.png
