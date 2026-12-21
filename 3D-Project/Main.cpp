@@ -71,13 +71,12 @@ int APIENTRY wWinMain(_In_ HINSTANCE hInstance,
 	}
 
 
-		dsView->Release();
-		dsTexture->Release();
-		rtv->Release();
-		swapChain->Release();
-		immediateContext->Release();
-		device->Release();
+	dsView->Release();
+	dsTexture->Release();
+	rtv->Release();
+	swapChain->Release();
+	immediateContext->Release();
+	device->Release();
 
-		return 0;
+	return 0;
 }
-	
