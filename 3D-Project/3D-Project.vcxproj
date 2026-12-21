@@ -156,6 +156,7 @@
     <ClInclude Include="WindowHelper.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="CameraD3D11.cpp" />
     <ClCompile Include="ConstantBufferD3D11.cpp" />
     <ClCompile Include="D3D11Helper.cpp" />
     <ClCompile Include="IndexBufferD3D11.cpp" />
